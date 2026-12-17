@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adaeze Adebajo — Model. Commercial, beauty and editorial portfolio.">
+  <meta name="theme-color" content="#e9e3d9">
+
+  <title>Adaeze Adebajo | Model Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#home" class="logo">AA.</a>
+
+    <nav>
+      <a href="#about">ABOUT</a>
+      <a href="#portfolio">PORTFOLIO</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- HOMEPAGE / HERO -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-image"></div>
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <p class="eyebrow">
+        MODEL · COMMERCIAL · BEAUTY · EDITORIAL
+      </p>
+
+      <h1>
+        Adaeze<br>
+        <em>Adebajo</em>
+      </h1>
+
+      <p class="tagline">
+        The face behind the vision.
+      </p>
+
+      <a href="#portfolio" class="hero-link">
+        EXPLORE MY WORK ↗
+      </a>
+
+    </div>
+
+    <div class="hero-bottom">
+      IBADAN, NIGERIA
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT -->
+
+  <section class="about section" id="about">
+
+    <p class="section-label">01 — ABOUT ME</p>
+
+    <div class="about-content">
+
+      <h2>
+        Presence is more than being seen.
+        <em>It's the feeling a photograph leaves behind.</em>
+      </h2>
+
+      <p>
+        I am Adaeze Adebajo, a model passionate about
+        visual storytelling, creative expression and
+        meaningful collaborations.
+
+        My work spans commercial, beauty and editorial
+        modelling, bringing versatility, confidence
+        and personality to every frame.
+      </p>
+
+      <a href="#contact" class="dark-link">
+        WORK WITH ME ↗
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- PORTFOLIO -->
+
+  <section class="portfolio section" id="portfolio">
+
+    <p class="section-label">02 — SELECTED WORK</p>
+
+    <div class="portfolio-heading">
+
+      <h2>In the <em>frame.</em></h2>
+
+      <p>
+        A collection of moments,<br>
+        expressions and stories.
+      </p>
+
+    </div>
+
+    <div class="gallery">
+
+      <img src="images/02.jpg" alt="Adaeze Adebajo portrait">
+      <img src="images/03.jpg" alt="Adaeze Adebajo beauty portfolio">
+      <img src="images/04.jpg" alt="Adaeze Adebajo editorial portfolio">
+      <img src="images/05.jpg" alt="Adaeze Adebajo modelling">
+      <img src="images/06.jpg" alt="Adaeze Adebajo portrait">
+      <img src="images/07.jpg" alt="Adaeze Adebajo editorial">
+      <img src="images/08.jpg" alt="Adaeze Adebajo beauty">
+      <img src="images/09.jpg" alt="Adaeze Adebajo commercial">
+      <img src="images/10.jpg" alt="Adaeze Adebajo modelling">
+      <img src="images/11.jpg" alt="Adaeze Adebajo portrait">
+      <img src="images/12.jpg" alt="Adaeze Adebajo beauty">
+      <img src="images/13.jpg" alt="Adaeze Adebajo editorial">
+      <img src="images/14.jpg" alt="Adaeze Adebajo commercial">
+      <img src="images/15.jpg" alt="Adaeze Adebajo portrait">
+      <img src="images/16.jpg" alt="Adaeze Adebajo modelling">
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+
+  <section class="contact section" id="contact">
+
+    <p class="section-label">03 — LET'S CONNECT</p>
+
+    <h2>
+      Have a vision?<br>
+      <em>Let's make it real.</em>
+    </h2>
+
+    <p>
+      Available for bookings, campaigns,
+      collaborations and creative projects.
+    </p>
+
+    <div class="contact-links">
+
+      <a
+        href="https://wa.me/2348139914197"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="whatsapp"
+      >
+        WHATSAPP ENQUIRIES ↗
+      </a>
+
+      <a
+        href="https://www.instagram.com/adaeze_adebajo/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="instagram"
+      >
+        INSTAGRAM @ADAEZE_ADEBAJO ↗
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <footer>
+
+    <a href="#home" class="logo">AA.</a>
+
+    <p>
+      © <span id="year"></span> Adaeze Adebajo.
+      All rights reserved.
+    </p>
+
+    <a href="#home">BACK TO TOP ↑</a>
+
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
